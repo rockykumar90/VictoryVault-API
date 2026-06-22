@@ -1,0 +1,11 @@
+# Dependency directories
+node_modules/
+
+# Local uploads
+uploads/*
+!uploads/.gitkeep
+
+# Environment variables
+.env
+.env.local
+.env.production
